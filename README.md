@@ -2,7 +2,7 @@
 
 # Andrés Mateo Padilla Forero
 
-Systems Engineering student at Universidad de Caldas (expected graduation: 2028-1) · Manizales, Colombia
+Systems Engineering student at Universidad de Caldas (expected graduation: 2027-1) · Manizales, Colombia
 
 I focus on **applied artificial intelligence** (LLMs, RAG and computer vision) and **full stack software development**. I am looking for a **professional internship of 6 months or more**.
 
