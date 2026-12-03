@@ -2,7 +2,7 @@
 
 # Andrés Mateo Padilla Forero
 
-Estudiante de Ingeniería de Sistemas en la Universidad de Caldas (grado previsto en 2028-1) · Manizales, Colombia
+Estudiante de Ingeniería de Sistemas en la Universidad de Caldas (grado previsto en 2027-1) · Manizales, Colombia
 
 Me enfoco en **inteligencia artificial aplicada** (LLMs, RAG y visión artificial) y en el **desarrollo de software full stack**. Estoy buscando una **práctica profesional de 6 meses o más**.
 
